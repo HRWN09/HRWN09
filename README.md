@@ -3,6 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Herwin+%F0%9F%91%8B;I+build+AI%2FML+and+full-stack+projects;Search+algorithms+%C2%B7+ML+models+%C2%B7+web+apps;Solving+DSA+problems+Often" alt="Hi, I'm Herwin. I build AI/ML and full-stack projects." />
 
 <p>
+  <a href="https://herw-in.vercel.app"><img src="https://img.shields.io/badge/Portfolio-herw.in-3DD598?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a>
   <a href="https://github.com/HRWN09/neuropath"><img src="https://img.shields.io/badge/Project-NeuroPath-8B5CF6?style=for-the-badge&logo=pytorch&logoColor=white" alt="NeuroPath" /></a>
   <a href="https://github.com/HRWN09/VetDiagno"><img src="https://img.shields.io/badge/Project-VetDiagno-0EA5E9?style=for-the-badge&logo=react&logoColor=white" alt="VetDiagno" /></a>
   <a href="https://leetcode.com/u/Hrwn09/"><img src="https://img.shields.io/badge/LeetCode-Hrwn09-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
@@ -80,7 +81,7 @@ apps, and the full stack around them.
 
 - **NeuroPath, phase 5:** Bayesian belief states, so the planner works when parts of the network are hidden
 - **DSA:** trees, graphs and heaps, one pattern at a time
-- **Portfolio:** building my own site at herw.in
+- **Portfolio:** live at [herw-in.vercel.app](https://herw-in.vercel.app), with a playable A* demo
 
 </details>
 
