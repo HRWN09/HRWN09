@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Herwin+%F0%9F%91%8B;I+build+AI%2FML+and+full-stack+projects;Search+algorithms+%C2%B7+ML+models+%C2%B7+web+apps;Solving+DSA+problems+Often" alt="Hi, I'm Herwin. I build AI/ML and full-stack projects." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Hrwn09+%F0%9F%91%8B;I+build+AI%2FML+and+full-stack+projects;Search+algorithms+%C2%B7+ML+models+%C2%B7+web+apps;Solving+DSA+problems+Often" alt="Hi, I'm Hrwn09. I build AI/ML and full-stack projects." />
 
 <p>
   <a href="https://herw-in.vercel.app"><img src="https://img.shields.io/badge/Portfolio-herw.in-3DD598?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a>
@@ -13,7 +13,7 @@
 
 ## About me
 
-I'm **Herwin Ian Quadras**, a developer from India who likes building things where
+I'm **Hrwn09**, a developer from India who likes building things where
 AI meets real software: search algorithms that learn, models wrapped in usable
 apps, and the full stack around them.
 
